@@ -1,7 +1,7 @@
 # Social media studio for Gemini CLI
 
 A [Gemini CLI](https://github.com/google-gemini/gemini-cli) extension that connects Gemini to
-[Social media studio](https://so-me.studio), so you can schedule and publish posts on 18 social
+[Social media studio](https://so-me.studio), so you can schedule and publish posts on 16 social
 platforms, manage drafts and media, reply from the unified inbox and check analytics from your
 terminal.
 
@@ -42,8 +42,10 @@ a server defined there takes precedence over the extension's:
 
 ## What you need
 
-- A Social media studio account on a paid plan (Lite, Creator, Standard, Advanced or Lifetime).
-  Paid plans start with a 7-day trial. Tool calls use MCP credits from the plan.
+- A Social media studio account. Every paid plan includes API access and the full tool set, and
+  a paid plan can start with a 7-day trial. The free plan can use the posting tools through the
+  OAuth sign-in until its free posts are used. Tool calls use MCP credits from the plan; see
+  [pricing](https://so-me.studio/pricing) for the current plans.
 - Social accounts connected in Social media studio.
 
 ## Example prompts
@@ -58,7 +60,7 @@ a server defined there takes precedence over the extension's:
 ## Platforms
 
 X, LinkedIn (profiles and Pages), Instagram, Facebook, TikTok, YouTube, Threads, Pinterest,
-Bluesky, Mastodon, Reddit, Google Business Profile, WordPress, Dev.to, Dribbble, Discord and Slack.
+Bluesky, Mastodon, Google Business Profile, WordPress, Dev.to, Dribbble, Discord and Slack.
 
 ## Links
 
