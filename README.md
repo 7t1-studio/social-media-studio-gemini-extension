@@ -42,10 +42,9 @@ a server defined there takes precedence over the extension's:
 
 ## What you need
 
-- A Social media studio account. Every paid plan includes API access and the full tool set, and
-  a paid plan can start with a 7-day trial. The free plan can use the posting tools through the
-  OAuth sign-in until its free posts are used. Tool calls use MCP credits from the plan; see
-  [pricing](https://so-me.studio/pricing) for the current plans.
+- A Social media studio account on a paid plan; a new workspace can start with a 7-day trial.
+  Every plan includes API access and the full tool set. Tool calls use MCP credits from the
+  plan; see [pricing](https://so-me.studio/pricing) for the current plans.
 - Social accounts connected in Social media studio.
 
 ## Example prompts
