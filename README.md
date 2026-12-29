@@ -5,7 +5,7 @@ A [Gemini CLI](https://github.com/google-gemini/gemini-cli) extension that conne
 platforms, manage drafts and media, reply from the unified inbox and check analytics from your
 terminal.
 
-It adds Social media studio's hosted MCP server (`https://api.so-me.studio/mcp`, Streamable HTTP)
+It adds Social media studio's hosted MCP server (`https://api.so-me.studio/mcp/assistant`, Streamable HTTP)
 and a short context file that tells Gemini how to use it safely.
 
 ## Install
@@ -33,7 +33,7 @@ a server defined there takes precedence over the extension's:
 {
   "mcpServers": {
     "social-media-studio": {
-      "httpUrl": "https://api.so-me.studio/mcp",
+      "httpUrl": "https://api.so-me.studio/mcp/assistant",
       "headers": { "X-API-Key": "sk_live_your_key" }
     }
   }
