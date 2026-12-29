@@ -1,10 +1,10 @@
 {
   "name": "social-media-studio",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Schedule and publish posts on 16 social platforms, manage drafts, inbox, media and analytics with Social media studio.",
   "mcpServers": {
     "social-media-studio": {
-      "httpUrl": "https://api.so-me.studio/mcp"
+      "httpUrl": "https://api.so-me.studio/mcp/assistant"
     }
   },
   "contextFileName": "GEMINI.md"
